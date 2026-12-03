@@ -1,40 +1,40 @@
 # Product Deals Monitor
 
-**Product Deals Monitor (PDM)** is an independent project focused on monitoring and organizing digital-product promotions. Its initial area of interest is Steam game offers, with a platform-neutral design intended to make future storefront integrations possible.
+**Product Deals Monitor（PDM）** 是一个独立的数字商品优惠监测与整理项目。项目初期聚焦 Steam 游戏优惠，并采用平台无关的设计，为未来接入其他商店预留空间。
 
-> **Public project status:** PDM-Core is currently in its preliminary, pre-release stage. The public repository contains the initial project overview, documentation baseline, and license. The reusable implementation and user-facing release materials will be published after review. Provider integrations are described as available only when their source permissions, privacy requirements, and technical reliability have been assessed.
+> **公开项目状态：** PDM-Core 目前处于预发布阶段。公开仓库现阶段包含初步项目介绍、文档基线和许可证。可复用的正式实现及面向用户的发行资料，将在完成审核后发布。只有在数据来源许可、隐私要求和技术可靠性均经过评估后，才会将相应 Provider 集成描述为可用。
 
-## Public project
+## 公开项目
 
-- **[PDM-Core](https://github.com/Product-Deals-Monitor/PDM-Core)** — The public home for PDM's reusable source distribution, project documentation, data schemas, examples, tests, and user guidance as they are released.
+- **[PDM-Core](https://github.com/Product-Deals-Monitor/PDM-Core)** — PDM 可复用核心源码、项目文档、数据结构定义、示例、测试和用户指南的公开发布仓库；相关内容将在审核通过后逐步发布。
 
-## Project goals
+## 项目目标
 
-- Track digital-product promotions and organize offer information in a consistent format.
-- Compare verified observations over time to identify meaningful changes.
-- Keep the core processing model independent of any single storefront.
-- Present source, region, currency, and observation-time information clearly so that results can be interpreted correctly.
+- 持续跟踪数字商品促销，并以一致的格式整理优惠信息。
+- 对经过验证的观测结果进行时间比较，识别有意义的变化。
+- 保持核心处理模型独立于任何单一商店。
+- 清晰呈现数据来源、地区、货币和观测时间，确保结果能够被正确理解。
 
-These are project goals, not a claim that every provider or feature is currently implemented or available.
+以上内容是项目目标，并不代表所有 Provider 或功能都已实现或可用。
 
-## Principles
+## 项目原则
 
-- **Respect provider rules:** Technical accessibility alone does not establish permission. Each provider and capability requires its own source, terms, privacy, and rate-limit review.
-- **Preserve data integrity:** Failed, stale, partial, or unverified observations must not be treated as valid empty results or replace a last-known-good baseline.
-- **Protect personal information:** Public source code, examples, and issue reports should not contain credentials, account identifiers, personal wishlists, inventory snapshots, or other sensitive user data.
-- **Respect access controls:** PDM does not seek to bypass platform privacy settings, authentication, anti-abuse controls, or rate limits.
-- **Report status honestly:** Planned capabilities, synthetic examples, and pre-release work must not be represented as verified live-provider coverage.
+- **遵守数据来源规则：** 技术上能够访问某个来源，并不代表获得了使用许可。每个 Provider 和每项能力都必须单独审查来源、条款、隐私和速率限制。
+- **保证数据完整性：** 失败、过期、部分缺失或未经验证的观测结果，不得被当作有效空结果，也不得替换最后一次有效基准。
+- **保护个人信息：** 公开源码、示例和问题报告中不得包含凭据、账号标识、个人愿望单、库存快照或其他敏感用户数据。
+- **尊重访问控制：** PDM 不会尝试绕过平台隐私设置、身份验证、反滥用控制或速率限制。
+- **如实说明状态：** 不得将计划中的能力、合成示例或预发布工作描述成已经验证的实时 Provider 覆盖。
 
-## License
+## 许可证
 
-The public PDM-Core project is distributed under the **PolyForm Noncommercial License 1.0.0**. Use, modification, and redistribution are permitted only within the scope and conditions of that license. The license does not grant commercial-use rights.
+公开的 PDM-Core 项目采用 **PolyForm Noncommercial License 1.0.0（PolyForm 非商业许可证 1.0.0）**。只有在该许可证的适用范围和条件内，才允许使用、修改和再分发；该许可证不授予商业使用权。
 
-See the complete [LICENSE](https://github.com/Product-Deals-Monitor/PDM-Core/blob/main/LICENSE) before using, modifying, or redistributing the project. This is a source-available noncommercial license, not an OSI-approved open-source license.
+使用、修改或再分发项目之前，请阅读完整的 [LICENSE](https://github.com/Product-Deals-Monitor/PDM-Core/blob/main/LICENSE)。这是一种源码可见的非商业许可证，并非 OSI 批准的开源许可证。
 
-## Feedback and contributions
+## 反馈与贡献
 
-Questions, bug reports, and proposals relating to the public project can be submitted through the [PDM-Core issue tracker](https://github.com/Product-Deals-Monitor/PDM-Core/issues). Please do not include credentials, account identifiers, personal wishlist or inventory data, or unredacted provider responses in public discussions. Contributions and redistribution remain subject to the project license.
+有关公开项目的问题、缺陷报告和改进建议，可以通过 [PDM-Core 问题跟踪区](https://github.com/Product-Deals-Monitor/PDM-Core/issues) 提交。请勿在公开讨论中包含凭据、账号标识、个人愿望单或库存数据，以及未经脱敏的 Provider 响应。所有贡献和再分发行为均须遵守项目许可证。
 
-## Disclaimer
+## 免责声明
 
-PDM is an independent project and is not affiliated with, endorsed by, or sponsored by Valve Corporation, Steam, SteamDB, or any other storefront or data provider. Product names and trademarks belong to their respective owners.
+PDM 是一个独立项目，与 Valve Corporation、Steam、SteamDB 或任何其他商店及数据提供方均无关联，也未获得其认可或赞助。所有第三方名称和商标均归其各自所有者所有。
